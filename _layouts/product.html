@@ -71,7 +71,7 @@ layout: default
         <p class="product-detail-price-note mt-4">Pre-orders aren't open yet.</p>
         <a href="{{ notification_href }}" class="explore-link is-blue is-large mt-4">Get notified</a>
         {% elsif page.productshopurl %}
-        <a href="{{ page.productshopurl }}" class="explore-link is-blue is-large mt-4" target="_blank">Buy now</a>
+        <a href="{{ page.productshopurl }}" class="explore-link is-blue is-large mt-4" target="_blank" rel="noopener noreferrer">{{ page.productshoplabel | default: 'Buy now' }}</a>
         {% endif %}
 
         {% if page.rating %}

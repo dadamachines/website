@@ -25,8 +25,8 @@ product_section_nav:
   - label: Specs
     url: '#specifications'
 product_nav_cta:
-  label: Get notified
-  url: '#newsletter'
+  label: Pre-order
+  url: https://schneidersladen.de/en/dadamachines-tbd-16
 reference_price_key: tbd_16
 app_slides:
   - label: MegaCommand Live
@@ -49,10 +49,10 @@ app_slides:
       <div class="tbd-actions">
         <a class="explore-link is-dark is-medium is-reversed" href="#sound">Explore
         </a>
-        <a class="explore-link is-blue is-medium" href="#newsletter">Get notified
+        <a class="explore-link is-blue is-medium" href="https://schneidersladen.de/en/dadamachines-tbd-16" target="_blank" rel="noopener noreferrer">Pre-order
         </a>
       </div>
-      <p class="tbd-launch-note">Pre-orders aren't open yet. Get notified when they open.</p>
+      <p class="tbd-launch-note">Available for pre-order at Schneidersladen.</p>
     </div>
     <div class="tbd-hero-product">
       <img src="{{ '/img/products/tbd-16/hero.webp' | relative_url }}" alt="TBD-16 production hardware with OLED display, four potentiometers and RGB step keys" width="1200" height="1254" fetchpriority="high">
@@ -298,13 +298,12 @@ app_slides:
     <div class="tbd-wrap tbd-split">
       <div class="tbd-story">
         <p class="tbd-section-label">Your next music machine</p>
-        <h2 id="dealer-title">Pre-orders open soon.</h2>
+        <h2 id="dealer-title">Pre-orders are open.</h2>
         {% include product-reference-price.html key=page.reference_price_key %}
-        <p>Pre-orders will open once the shipping date is confirmed. Get notified when you can order through Schneidersladen and future retail partners.</p>
+        <p>You can now pre-order tbd-16 from Schneidersladen.</p>
         <p class="tbd-dealer-note">Prices outside Germany may vary. Your dealer confirms local pricing and shipping.</p>
         <div class="tbd-actions">
-          <a class="explore-link is-blue is-medium" href="#newsletter">Get notified</a>
-          <a class="explore-link is-dark is-medium" href="https://schneidersladen.de/en/dadamachines-tbd-16" target="_blank" rel="noopener noreferrer">View at Schneidersladen <span aria-hidden="true">↗</span></a>
+          <a class="explore-link is-blue is-medium" href="https://schneidersladen.de/en/dadamachines-tbd-16" target="_blank" rel="noopener noreferrer">Pre-order <span aria-hidden="true">↗</span></a>
         </div>
       </div>
       <div class="tbd-dealer-image">
@@ -315,10 +314,10 @@ app_slides:
   <section class="tbd-newsletter has-text-centered" id="newsletter" aria-labelledby="updates-title">
     <div class="tbd-newsletter-inner">
       <h2 id="updates-title">Stay in the loop</h2>
-      <p>Sign up to hear when tbd-16 pre-orders open, plus news on firmware, new machines and what we're building next.</p>
+      <p>Sign up for tbd-16 updates, firmware news, new machines and what we're building next.</p>
       <label class="tbd-email-label" for="contact_email_tbd16_updates">Your email address</label>
       {% include newsletter-with-intent.html data_key="interest_tbd_sixteen" id_suffix="tbd16_updates" theme="dark" button_class="is-blue" %}
-      <p class="tbd-newsletter-disclaimer">Newsletter signup does not reserve a unit. The shipping date is not confirmed yet.</p>
+      <p class="tbd-newsletter-disclaimer">Newsletter signup does not reserve a unit. See Schneidersladen for current delivery information.</p>
       <p class="tbd-newsletter-question">Questions? <a href="https://forum.dadamachines.com/t/tbd-16-questions/776/19" target="_blank" rel="noopener noreferrer">Join the conversation on our forum.</a>
       </p>
     </div>

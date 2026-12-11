@@ -10,8 +10,8 @@
   tone: blue
   url: /products/tbd-16/
   link_text: Explore tbd-16
-  notification_url: /products/tbd-16/#newsletter
-  status: Pre-orders aren't open yet. Sign up to hear when they open.
+  preorder_url: https://schneidersladen.de/en/dadamachines-tbd-16
+  status: Available for pre-order at Schneidersladen.
 - id: automat
   eyebrow: MIDI meets the physical world.
   title: Turn objects into instruments.

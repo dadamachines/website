@@ -3,6 +3,24 @@ https://dadamachines.com
 
 contributions welcome.
 
+## Local development
+
+Use the Ruby version in `.ruby-version` (Ruby 3.3, matching CI). With chruby,
+run `chruby ruby-$(cat .ruby-version)` in your terminal, or let chruby's
+auto-switcher select it when you enter the project directory.
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+To check a production build:
+
+```sh
+JEKYLL_ENV=production bundle exec jekyll build
+node scripts/audit-built-site.mjs _site --all
+```
+
 
 ## This site uses the bulma-clean-theme
 

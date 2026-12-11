@@ -8,7 +8,9 @@
     <p>{{ include.story.description }}</p>
     <div class="tbd-actions">
       <a class="explore-link is-dark is-medium is-reversed" href="{{ include.story.url | relative_url }}">{{ include.story.link_text }}</a>
-      {% if include.story.notification_url %}
+      {% if include.story.preorder_url %}
+      <a class="explore-link is-blue is-medium" href="{{ include.story.preorder_url }}" target="_blank" rel="noopener noreferrer">Pre-order</a>
+      {% elsif include.story.notification_url %}
       <a class="explore-link is-blue is-medium" href="{{ include.story.notification_url | relative_url }}">Get notified</a>
       {% endif %}
     </div>

@@ -10,9 +10,10 @@ hide_hero: true
 show_sidebar: false
 image: /img/products/tbd-16/hero.webp
 reference_price_key: tbd_16
-launch_updates: true
+productshopurl: https://schneidersladen.de/en/dadamachines-tbd-16
+productshoplabel: Pre-order at Schneidersladen
+preorder: true
 product_render: true
-notification_url: '#newsletter'
 ---
 
 <link rel="stylesheet" href="{{ '/assets/css/product-story.css' | relative_url }}">
@@ -52,16 +53,16 @@ notification_url: '#newsletter'
 
 <section class="product-description-prose product-launch-info" aria-labelledby="launch-title">
   <h2 id="launch-title">Availability</h2>
-  <p>Pre-orders aren't open yet. We'll open them once the shipping date has been confirmed with our supplier. Newsletter signup does not reserve a unit.</p>
+  <p>Available for pre-order at <a href="https://schneidersladen.de/en/dadamachines-tbd-16" target="_blank" rel="noopener noreferrer">Schneidersladen</a>. See Schneidersladen for current delivery information.</p>
   <p><a href="{{ '/products/tbd-16/' | relative_url }}">Explore the instrument, demo, production photos and team →</a></p>
 </section>
 
 <section class="tbd-page tbd-newsletter has-text-centered" id="newsletter" aria-labelledby="shop-updates-title">
   <div class="tbd-newsletter-inner">
     <h2 id="shop-updates-title">Stay in the loop</h2>
-    <p>Sign up to hear when tbd-16 pre-orders open, plus news on firmware and new machines.</p>
+    <p>Sign up for tbd-16 updates, firmware news and new machines.</p>
     <label class="tbd-email-label" for="contact_email_tbd16_shop_updates">Your email address</label>
     {% include newsletter-with-intent.html data_key="interest_tbd_sixteen" id_suffix="tbd16_shop_updates" theme="dark" button_class="is-blue" %}
-    <p class="tbd-newsletter-disclaimer">The shipping date is not confirmed yet. Newsletter signup does not reserve a unit.</p>
+    <p class="tbd-newsletter-disclaimer">Newsletter signup does not reserve a unit.</p>
   </div>
 </section>
