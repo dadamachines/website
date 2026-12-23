@@ -69,7 +69,7 @@ app_slides:
       <h2 id="video-title">tbd-16 in action</h2>
     </div>
     <div class="embed-container">
-      <iframe src="https://www.youtube-nocookie.com/embed/eMGTP3dQRv0" title="TBD-16 Groovebox demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/0trHn5VOaQM" title="TBD-16 Groovebox demo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
   </section>
   <section class="tbd-introduction tbd-wrap" id="introduction" aria-labelledby="intro-title">
