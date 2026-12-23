@@ -161,6 +161,14 @@ app_slides:
       </figure>
     </div>
   </section>
+  <section class="tbd-video" aria-labelledby="workshop-title">
+    <div class="tbd-wrap tbd-video-heading">
+      <h2 id="workshop-title">Presentation & workshop at SchneidersLaden</h2>
+    </div>
+    <div class="embed-container">
+      <iframe src="https://www.youtube-nocookie.com/embed/pct0JU27_Go" title="dadamachines TBD-16 – Presentation and Workshop at SchneidersLaden" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
+  </section>
   <section class="tbd-connections" id="connections" aria-labelledby="connections-title">
     <div class="tbd-wrap">
       <p class="tbd-section-label">Connect & create</p>
